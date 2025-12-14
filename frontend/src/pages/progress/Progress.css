@@ -1,0 +1,135 @@
+/* 🌤️ Light Background */
+.progress-section {
+  min-height: 100vh;
+  background: #f8fafc; /* Light soft background */
+  color: #1e293b;
+  padding: 80px 5%;
+  text-align: center;
+}
+
+/* Title */
+.progress-title {
+  font-size: 2.3rem;
+  background: linear-gradient(to right, #2563eb, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 50px;
+}
+
+/* Summary */
+.progress-summary {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.summary-card {
+  background: #ffffff; 
+  padding: 25px 35px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+}
+
+.summary-card h2 {
+  font-size: 2rem;
+  color: #2563eb;
+}
+
+.summary-card p {
+  color: #475569;
+  font-size: 1rem;
+}
+
+/* Progress Cards Grid */
+.progress-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 40px;
+}
+
+/* Course Progress Cards */
+.progress-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: left;
+}
+
+.progress-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Progress Info */
+.progress-info h3 {
+  color: #2563eb;
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.progress-info p {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 10px;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+  width: 100%;
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 1s ease-in-out;
+  background: linear-gradient(90deg, #38bdf8, #2563eb);
+}
+
+/* Continue Button */
+.continue-btn {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.continue-btn:hover {
+  background: linear-gradient(90deg, #60a5fa, #3b82f6);
+  transform: translateY(-2px);
+}
+
+.continue-btn:disabled {
+  background: linear-gradient(90deg, #22c55e, #15803d);
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .progress-title {
+    font-size: 1.8rem;
+  }
+
+  .summary-card h2 {
+    font-size: 1.5rem;
+  }
+}

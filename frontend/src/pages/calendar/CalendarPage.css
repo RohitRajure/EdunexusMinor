@@ -1,0 +1,150 @@
+.calendar-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+/* Header */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.calendar-header h2 {
+  font-size: 1.8rem;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* Month navigation buttons */
+.nav-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.4rem 1rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.nav-btn:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* Back button */
+.calendar-back {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.back-btn {
+  background: #e11d48;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.back-btn:hover {
+  background: #be123c;
+  transform: scale(1.05);
+}
+
+/* Weekdays row */
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background: #e0f2fe;
+  border-radius: 10px;
+  padding: 0.6rem 0;
+  color: #0f172a;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Calendar grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+/* Day boxes */
+.day-box {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1.2rem 0;
+  color: #334155;
+  font-weight: 500;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.day-box:hover {
+  background: #3b82f6;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Empty placeholders */
+.empty {
+  visibility: hidden;
+}
+
+/* ✅ Highlight today's date */
+.today {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #fff;
+  font-weight: 700;
+  border: 2px solid #1e3a8a;
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.6);
+  animation: glow 1.5s infinite alternate;
+  transform: scale(1.05);
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px rgba(37, 99, 235, 0.5);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.8);
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .calendar-container {
+    padding: 1rem;
+  }
+
+  .calendar-header h2 {
+    font-size: 1.4rem;
+  }
+
+  .day-box {
+    padding: 0.8rem 0;
+    font-size: 0.9rem;
+  }
+
+  .weekdays div {
+    font-size: 0.85rem;
+  }
+
+  .back-btn {
+    font-size: 0.9rem;
+    padding: 0.4rem 1rem;
+  }
+}

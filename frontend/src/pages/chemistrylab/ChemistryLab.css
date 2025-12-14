@@ -1,0 +1,88 @@
+.chemistry-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+  color: white;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  perspective: 1000px;
+}
+
+.back-btn {
+  align-self: flex-start;
+  background: #1e293b;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+.back-btn:hover {
+  background: #334155;
+  transform: translateX(-3px);
+}
+
+.chemistry-title {
+  font-size: 2rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #81ecec;
+  text-shadow: 0 0 10px #00cec9, 0 0 20px #00cec9;
+}
+
+.chemistry-desc {
+  text-align: center;
+  max-width: 600px;
+  color: #cfd8dc;
+  margin-bottom: 2rem;
+}
+
+.chemistry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1100px;
+  transform-style: preserve-3d;
+}
+
+.chemistry-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.4s ease;
+  transform: rotateY(0deg);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.1);
+  position: relative;
+}
+
+.chemistry-card:hover {
+  transform: translateY(-10px) rotateY(5deg);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  background: linear-gradient(135deg, var(--accent), rgba(255,255,255,0.05));
+}
+
+.chemistry-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  text-shadow: 0 0 10px var(--accent);
+}
+
+.formula {
+  margin-top: 1rem;
+  background: rgba(255,255,255,0.08);
+  padding: 0.6rem;
+  border-radius: 8px;
+  font-family: "Courier New", monospace;
+  font-size: 0.95rem;
+  color: #fff;
+}

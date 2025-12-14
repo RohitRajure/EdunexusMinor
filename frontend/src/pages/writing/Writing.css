@@ -1,0 +1,233 @@
+/* ===== Universe Background ===== */
+.writing-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #000014, #000010 80%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+  position: relative;
+  text-align: center;
+  padding-bottom: 4rem;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Moving stars background */
+.writing-container::before,
+.writing-container::after {
+  content: "";
+  position: absolute;
+  width: 300%;
+  height: 300%;
+  top: -100%;
+  left: -100%;
+  background: transparent url("https://i.imgur.com/YKY28eT.png") repeat;
+  animation: starsMove 150s linear infinite;
+  z-index: 0;
+  opacity: 0.6;
+}
+.writing-container::after {
+  animation-duration: 250s;
+  opacity: 0.4;
+}
+
+@keyframes starsMove {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(1000px, 2000px);
+  }
+}
+
+/* ===== Title & Subtitle ===== */
+.writing-title {
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #00ffff, #007bff, #8000ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+  margin-top: 2rem;
+  z-index: 2;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.writing-subtitle {
+  font-size: 1.2rem;
+  color: #b3e6ff;
+  text-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  margin-bottom: 2rem;
+  z-index: 2;
+}
+
+/* ===== Editor Section ===== */
+.writing-editor {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 25px;
+  padding: 2rem;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  width: 80%;
+  max-width: 900px;
+  z-index: 2;
+  animation: floatIn 1.5s ease-in-out;
+}
+
+.writing-textarea {
+  width: 100%;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 15px;
+  padding: 1rem;
+  color: #fff;
+  font-size: 1rem;
+  resize: none;
+  outline: none;
+  box-shadow: inset 0 0 15px rgba(0, 255, 255, 0.1);
+}
+
+.writing-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===== Buttons ===== */
+.writing-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.writing-btn {
+  padding: 0.8rem 2rem;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+.save {
+  background: linear-gradient(90deg, #00ffff, #007bff);
+  color: #000;
+}
+.save:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.7);
+}
+
+.clear {
+  background: linear-gradient(90deg, #ff0077, #ff7700);
+  color: #fff;
+}
+.clear:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(255, 100, 0, 0.6);
+}
+
+.back {
+  background: linear-gradient(90deg, #007bff, #8000ff);
+  color: #fff;
+}
+.back:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(128, 0, 255, 0.6);
+}
+
+/* ===== Notes Grid ===== */
+.saved-heading {
+  font-size: 2rem;
+  color: #66ffff;
+  text-shadow: 0 0 10px rgba(102, 255, 255, 0.6);
+  margin-top: 3rem;
+  z-index: 2;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 80%;
+  margin-top: 2rem;
+  z-index: 2;
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 15px;
+  padding: 1.2rem;
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.note-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+}
+
+.note-card p {
+  margin-bottom: 0.8rem;
+}
+
+.delete-btn {
+  background: linear-gradient(90deg, #ff004c, #ff7700);
+  border: none;
+  color: #fff;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.delete-btn:hover {
+  background: linear-gradient(90deg, #ff7700, #ff004c);
+  box-shadow: 0 0 15px rgba(255, 100, 0, 0.5);
+}
+
+.no-notes {
+  color: rgba(255, 255, 255, 0.7);
+  font-style: italic;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .writing-editor {
+    width: 90%;
+  }
+  .writing-title {
+    font-size: 2.2rem;
+  }
+  .writing-btn-group {
+    flex-direction: column;
+  }
+}

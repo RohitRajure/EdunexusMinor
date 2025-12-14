@@ -1,0 +1,150 @@
+/* 🌆 Fullscreen Hero Section */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 🖼️ Background image (clear, full cover) */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.45) contrast(1.1) saturate(1.1);
+  transform: scale(1);
+  transition: transform 8s ease-in-out;
+}
+
+/* Animate slow zoom (parallax-like) */
+.hero-section:hover .hero-bg {
+  transform: scale(1.08);
+}
+
+/* 🌟 Centered hero content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0 1rem;
+  animation: fadeUp 2s ease-out forwards;
+}
+
+/* ✨ Fade-up entry animation */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+
+/* 💫 Main title (3D + gradient text) */
+.hero-welcome {
+  font-size: 4.5rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.4),
+    0 4px 10px rgba(0, 0, 0, 0.3),
+    0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 1.2s ease, text-shadow 1.2s ease;
+}
+
+/* 🎨 “Edunexus” special gradient + 3D pop */
+.brand-text {
+  background: linear-gradient(90deg, #290ada, #c7e80e, #15bb09);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow:
+    0 2px 8px rgba(5, 113, 68, 0.5),
+    0 4px 15px rgba(38, 3, 71, 0.4),
+    0 6px 25px rgba(187, 231, 10, 0.3);
+  display: inline-block;
+  transform: perspective(800px) rotateX(10deg);
+  animation: textReveal 2.5s ease-in-out forwards;
+}
+
+/* Smooth text reveal effect */
+@keyframes textReveal {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) rotateX(80deg) translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) rotateX(0deg) translateY(0);
+  }
+}
+
+/* Hover effect — Edunexus pops forward */
+.brand-text:hover {
+  transform: perspective(800px) rotateY(8deg) scale(1.08);
+  transition: transform 1s ease;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-size: 1.6rem;
+  margin-top: 1rem;
+  color: #e0f2fe;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Description */
+.hero-text {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #e2e8f0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+  opacity: 0;
+  animation: fadeText 2.8s ease-in-out 0.5s forwards;
+}
+
+/* Fade-in text */
+@keyframes fadeText {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 📱 Responsive adjustments */
+@media (max-width: 1024px) {
+  .hero-welcome {
+    font-size: 3.2rem;
+  }
+  .hero-subtitle {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-welcome {
+    font-size: 2.3rem;
+    letter-spacing: 1px;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  .hero-text {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,184 @@
+/* ✨ Base Reset */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f8fafc; /* light background */
+  color: #111827; /* dark text */
+}
+
+/* 🌄 Hero Section */
+.about-hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(145deg, #e5e7eb, #f3f4f6); /* light gradient */
+  color: #111827;
+  perspective: 1000px;
+  animation: fadeInHero 1.2s ease-in-out forwards;
+}
+
+.about-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  transform: translateZ(40px);
+  color: #111827;
+  text-transform: uppercase;
+}
+
+.about-heading span {
+  color: #38bdf8;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+.about-intro {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: #374151; /* muted dark text */
+}
+
+/* 🎯 Info Cards Section */
+.about-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background: #f3f4f6; /* light background */
+}
+
+.info-card {
+  background: linear-gradient(145deg, #ffffff, #e5e7eb); /* light card */
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  color: #111827;
+  border-radius: 16px;
+  width: 320px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* lighter shadow */
+  transition: all 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+.info-card:hover {
+  transform: rotateY(10deg) rotateX(5deg) translateY(-10px);
+  box-shadow: 0 20px 40px rgba(56, 189, 248, 0.2); /* soft neon effect */
+}
+
+.info-icon {
+  font-size: 2.5rem;
+  color: #38bdf8;
+  margin-bottom: 1rem;
+}
+
+/* 👥 Team Section */
+.team-section {
+  background: #f8fafc; /* light background */
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.team-heading {
+  font-size: 2.5rem;
+  color: #111827; /* dark heading */
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+.member-card {
+  background: linear-gradient(145deg, #ffffff, #e5e7eb); /* light card */
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 16px;
+  width: 270px;
+  padding: 2rem 1.5rem;
+  color: #111827;
+  transition: all 0.5s ease;
+  transform-style: preserve-3d;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.member-card:hover {
+  transform: rotateY(10deg) rotateX(-5deg) scale(1.05);
+  box-shadow: 0 20px 40px rgba(56, 189, 248, 0.15);
+}
+
+.member-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid #38bdf8;
+}
+
+.member-info h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.role {
+  color: #38bdf8; /* role text in bright blue */
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.skills span {
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 12px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.skills span:hover {
+  background: #38bdf8;
+  color: #f8fafc; /* text on hover */
+}
+
+/* ⚙️ Animations */
+@keyframes fadeInHero {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .about-heading {
+    font-size: 2.2rem;
+  }
+
+  .about-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .info-card {
+    width: 90%;
+  }
+}

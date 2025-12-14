@@ -1,0 +1,119 @@
+/* 🌐 Container */
+.university-container {
+  min-height: 100vh;
+  padding: 60px 40px;
+  background: radial-gradient(circle at top left, #0f172a, #1e293b, #0a0e1a);
+  color: #fff;
+  text-align: center;
+}
+
+/* 🎓 Heading */
+.uni-heading {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 3px 15px rgba(147, 51, 234, 0.4);
+}
+
+.notes-info{
+  padding-left: 20px;
+}
+.uni-subtext {
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+/* 🧱 Grid layout */
+.uni-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  align-items: stretch;
+  padding-bottom: 80px;
+}
+
+/* 🪩 3D Card */
+.uni-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 30px rgba(59, 130, 246, 0.2);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: all 0.35s ease;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transform-style: preserve-3d;
+}
+
+.uni-card:hover {
+  transform: translateY(-10px) rotateY(5deg) rotateX(2deg);
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(59, 130, 246, 0.25));
+  box-shadow:
+    0 8px 25px rgba(59, 130, 246, 0.4),
+    0 0 20px rgba(147, 51, 234, 0.3);
+}
+
+/* 🎓 Card title */
+.uni-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin: 0;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .uni-heading {
+    font-size: 2.2rem;
+  }
+  .uni-title {
+    font-size: 1.1rem;
+  }
+  .uni-card {
+    padding: 18px;
+  }
+}
+
+.pdf-container {
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background: #f5f7fa; /* ❤️ Very light clean background */
+  border-radius: 14px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Wider iframe */
+.pdf-frame {
+  width: 100%;        /* Increased width */
+  height: 87.5vh;  
+  background: #ffffff;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .pdf-frame {
+    width: 100%;
+    height: 650px;
+  }
+}
+.download-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.download-btn:hover {
+  background: #0056cc;
+}

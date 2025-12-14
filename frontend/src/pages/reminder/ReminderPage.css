@@ -1,0 +1,149 @@
+/* 🌤️ Main Container – Light Theme */
+.reminder-container {
+  min-height: 100vh;
+  background: #f5f7fa; /* Soft light grey */
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🔙 Back Button */
+.back-btn {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  margin-bottom: 25px;
+}
+.back-btn:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}
+
+/* 🧠 Title */
+.reminder-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 35px;
+  background: linear-gradient(90deg, #3b82f6, #06b6d4, #4f46e5);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-align: center;
+}
+
+/* 📝 Form */
+.reminder-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+.reminder-form input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 2px solid #e2e8f0;
+  outline: none;
+  font-size: 15px;
+  background: #ffffff;
+  color: #1f2937;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.reminder-form input:focus {
+  border-color: #3b82f6;
+}
+
+.add-btn {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.add-btn:hover {
+  background: #059669;
+  transform: scale(1.05);
+}
+
+/* 📋 Reminder Cards Grid */
+.reminder-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* 🌼 Light Card */
+.reminder-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.07);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+.reminder-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.25);
+}
+
+.reminder-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.reminder-card p {
+  margin-bottom: 12px;
+  color: #475569;
+}
+
+/* ❌ Delete Button */
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.delete-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+/* 💤 Empty Message */
+.no-reminder {
+  color: #64748b;
+  font-size: 1.1rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+  .reminder-form {
+    flex-direction: column;
+    align-items: center;
+  }
+  .reminder-form input,
+  .add-btn {
+    width: 90%;
+  }
+}

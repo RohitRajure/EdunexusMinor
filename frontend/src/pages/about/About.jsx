@@ -2,7 +2,7 @@ import React from "react";
 import Navbar from "../../components/Navbar";
 import vinayakImg from "../../assets/vinayak.jpg";
 import rohitImg from "../../assets/RohitRajure.jpg";
-import samarthImg from "../../assets/samarth.jpg";
+import samarthImg from "../../assets/Samarth.jpg";
 import triptiImg from "../../assets/tripti.jpg";
 import "./About.css";
 
